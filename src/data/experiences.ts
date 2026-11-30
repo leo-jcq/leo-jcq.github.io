@@ -3,16 +3,17 @@ import type { Experience } from '@/types/app';
 const experiences: Experience[] = [
     {
         company: 'GIP FIPAG',
-        role: 'Tech lead',
+        role: 'Développeur full stack',
         date: 'Septembre 2026 - maintenant  | Février - Août 2026 (stage) | septembre 2023 - août 2024 (alternance)',
         points: [
-            "Refonte complète d'une application web de pilotage budgétaire",
+            "Refonte complète d'une application web de pilotage budgétaire (100 utilisateurs)",
             'Conception du modèle de données répondant aux nouveaux besoins fonctionnels',
             'Prototypage et maquettage pour valider architecture et ergonomie',
             "Développement complet de la nouvelle version de l'application",
             "Diagnostic et résolution d'anomalies applicatives (maintenance corrective)",
             "Optimisation des performances SQL (jusqu'à 20x plus rapide)",
-            "Configuration complète de l'environnement de production"
+            "Configuration complète de l'environnement de production",
+            "Responsable des choix techniques"
         ]
     },
     {
