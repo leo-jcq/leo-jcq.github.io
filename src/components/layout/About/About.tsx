@@ -1,17 +1,18 @@
 import portrait from '@/assets/imgs/portrait.png';
 import Section from '@/components/ui/Section';
 import useIntersectionObserver from '@/hooks/useIntersectionObserver';
-import './About.scss';
 import useMobileSize from '@/hooks/useMobileSize';
+import './About.scss';
 
 const TECHS = [
-    'TypeScript',
+    'JavaScript / TypeScript',
     'React / Next.js',
     'Vue.js',
     'Angular',
     'C# / .NET',
     'SQL',
-    'Cloud & DevOps'
+    'Cloud & DevOps',
+    'C/C++'
 ];
 
 function About() {
